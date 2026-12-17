@@ -1,4 +1,4 @@
-﻿![Pablo A. Churín — Guía Tecnológico](github-banner.png)
+﻿![Pablo A. Churín — Lumnek](github-banner.png)
 
 ### 👋 Hola, soy Pablo — Lumnek
 
